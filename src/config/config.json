@@ -16,10 +16,10 @@
     "footer_wordmark_alt": "KONSAl logo"
   },
   "fonts": {
-    "google_families": ["Geist:300,400,500,600,700", "Instrument Serif:300,400,500,600,700"]
-  },
-  "webflow": {
-    "site_id": "688ac5029829b6b8a54f7982"
+    "google_families": [
+      "Geist:300,400,500,600,700",
+      "Instrument Serif:300,400,500,600,700"
+    ]
   },
   "social": {
     "label": "Social media",
@@ -29,7 +29,15 @@
     "linkedin": "https://www.linkedin.com/"
   },
   "credits": [
-    { "prefix": "Design by", "label": "Glimix Studio", "url": "https://glimix.studio" },
-    { "prefix": "Powered by", "label": "Webflow", "url": "https://webflow.com" }
+    {
+      "prefix": "Design by",
+      "label": "Glimix Studio",
+      "url": "https://glimix.studio"
+    },
+    {
+      "prefix": "Powered by",
+      "label": "Webflow",
+      "url": "https://webflow.com"
+    }
   ]
 }

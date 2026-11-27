@@ -85,7 +85,7 @@ src/
 public/
 ├── images/           All theme images
 ├── uploads/          Demo content images (exported from Strapi)
-└── js/webflow.js     Interactions runtime (animations, menu, slider, lightbox, forms)
+└── js/interactions.js Interactions runtime (animations, menu, slider, lightbox, forms)
 ```
 
 ### Common edits
@@ -137,10 +137,10 @@ The Strapi project in `strapi/` is deployed separately, for example on Strapi Cl
 
 ## Interactions
 
-Animations, the mobile menu, the Pages dropdown, the testimonial slider, the video lightbox and form states are run by the template's original `public/js/webflow.js`. The script targets elements by their `data-w-id` attributes and the page id on `<html data-wf-page>`, so leave those attributes in place when editing markup. Each page passes its id to `BaseLayout` as `wfPage`.
+Animations, the mobile menu, the Pages dropdown, the testimonial slider, the video lightbox and form states are run by the template's original `public/js/interactions.js`. The script targets elements by their `data-w-id` attributes and the page id on `<html data-wf-page>`, so leave those attributes in place when editing markup. Each page passes its id to `BaseLayout` as `wfPage`.
 
 ### Forms
 
 The contact forms keep the template's markup and validation. To receive submissions, set the form's `action` to your form service, such as Formspree, Netlify Forms or your own endpoint.
 
-The `/401` page shows the template's password-page design. Its form posts to Webflow's password endpoint (`/.wf_auth`), which only exists on Webflow hosting. Protect pages through your host instead, for example with Netlify or Vercel password protection.
+The `/401` page shows the template's password-page design. Its form posts to the template's original password endpoint (`/.wf_auth`), which only exists on Webflow hosting. Protect pages through your host instead, for example with Netlify or Vercel password protection.
