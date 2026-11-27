@@ -1,0 +1,36 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/layout/Navbar.astro';
+import Footer from '../../components/layout/Footer.astro';
+import BlogDetailsSection from '../../components/sections/BlogDetailsSection.astro';
+import RelatedBlogSection from '../../components/sections/RelatedBlogSection.astro';
+import CtaSection from '../../components/sections/CtaSection.astro';
+import config from '../../config/config.json';
+import { getBlogs, mediaUrl, type Blog } from '../../lib/strapi';
+
+export const getStaticPaths = (async () => {
+  const blogs = await getBlogs();
+  return blogs.map((blog) => ({ params: { slug: blog.slug }, props: { blog } }));
+}) satisfies GetStaticPaths;
+
+const { blog } = Astro.props as { blog: Blog };
+---
+
+<BaseLayout
+  wfPage="688da7783f79e133d6d3796f"
+  title={`${blog.title} - ${config.site.name}`}
+  description={blog.summary || undefined}
+  image={blog.image ? mediaUrl(blog.image.url) : undefined}
+  type="article"
+>
+  <div class="page-wrapper">
+    <Navbar />
+    <div class="main">
+      <BlogDetailsSection blog={blog} />
+      <RelatedBlogSection currentSlug={blog.slug} />
+      <CtaSection />
+    </div>
+    <Footer />
+  </div>
+</BaseLayout>

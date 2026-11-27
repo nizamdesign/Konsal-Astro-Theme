@@ -1,0 +1,3056 @@
+{
+  "blogs": [
+    {
+      "id": 14,
+      "documentId": "ufoofjc8i50ks5bwsudmozmc",
+      "title": "How to turn discovery calls into loyal clients",
+      "slug": "how-to-turn-discovery-calls-into-loyal-clients",
+      "summary": "Consulting isn’t an expense  it’s an investment. Here's what that return really looks like.",
+      "authorName": "David Backham",
+      "readingTime": "04 min",
+      "publishedDate": "2025-08-17",
+      "isFeatured": true,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:48.620Z",
+      "updatedAt": "2026-11-27T15:29:48.620Z",
+      "publishedAt": "2026-11-27T15:29:48.637Z",
+      "image": {
+        "id": 12,
+        "documentId": "e6z08py9iqz1pksaaxzx4e86",
+        "name": "Blog-Image-7.webp",
+        "alternativeText": "How to turn discovery calls into loyal clients",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1763,
+        "height": 1762,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Blog-Image-7.webp",
+            "hash": "thumbnail_Blog_Image_7_9c92dd839a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 156,
+            "height": 156,
+            "size": 3.96,
+            "sizeInBytes": 3962,
+            "url": "/uploads/thumbnail_Blog_Image_7_9c92dd839a.webp"
+          },
+          "medium": {
+            "name": "medium_Blog-Image-7.webp",
+            "hash": "medium_Blog_Image_7_9c92dd839a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 750,
+            "height": 750,
+            "size": 26.76,
+            "sizeInBytes": 26764,
+            "url": "/uploads/medium_Blog_Image_7_9c92dd839a.webp"
+          },
+          "large": {
+            "name": "large_Blog-Image-7.webp",
+            "hash": "large_Blog_Image_7_9c92dd839a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 1000,
+            "height": 999,
+            "size": 36.73,
+            "sizeInBytes": 36734,
+            "url": "/uploads/large_Blog_Image_7_9c92dd839a.webp"
+          },
+          "small": {
+            "name": "small_Blog-Image-7.webp",
+            "hash": "small_Blog_Image_7_9c92dd839a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 500,
+            "height": 500,
+            "size": 16.83,
+            "sizeInBytes": 16830,
+            "url": "/uploads/small_Blog_Image_7_9c92dd839a.webp"
+          }
+        },
+        "hash": "Blog_Image_7_9c92dd839a",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 69.71,
+        "url": "/uploads/Blog_Image_7_9c92dd839a.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:48.381Z",
+        "updatedAt": "2026-11-27T15:29:48.381Z",
+        "publishedAt": "2026-11-27T15:29:48.382Z"
+      }
+    },
+    {
+      "id": 12,
+      "documentId": "l72mj3r6mx0km0ucukh23o37",
+      "title": "The real ROI of business consulting",
+      "slug": "the-real-roi-of-business-consulting",
+      "summary": null,
+      "authorName": "Jhon Wilson",
+      "readingTime": "04 min",
+      "publishedDate": "2025-08-25",
+      "isFeatured": false,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:47.872Z",
+      "updatedAt": "2026-11-27T15:29:47.872Z",
+      "publishedAt": "2026-11-27T15:29:47.882Z",
+      "image": {
+        "id": 11,
+        "documentId": "jj2wfcbb1p2kdd6bk0rgm80y",
+        "name": "Blog-Image-6.webp",
+        "alternativeText": "The real ROI of business consulting",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1701,
+        "height": 1892,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Blog-Image-6.webp",
+            "hash": "thumbnail_Blog_Image_6_7c53261396",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 140,
+            "height": 156,
+            "size": 3.74,
+            "sizeInBytes": 3742,
+            "url": "/uploads/thumbnail_Blog_Image_6_7c53261396.webp"
+          },
+          "medium": {
+            "name": "medium_Blog-Image-6.webp",
+            "hash": "medium_Blog_Image_6_7c53261396",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 674,
+            "height": 750,
+            "size": 53.66,
+            "sizeInBytes": 53660,
+            "url": "/uploads/medium_Blog_Image_6_7c53261396.webp"
+          },
+          "small": {
+            "name": "small_Blog-Image-6.webp",
+            "hash": "small_Blog_Image_6_7c53261396",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 450,
+            "height": 500,
+            "size": 28.12,
+            "sizeInBytes": 28116,
+            "url": "/uploads/small_Blog_Image_6_7c53261396.webp"
+          },
+          "large": {
+            "name": "large_Blog-Image-6.webp",
+            "hash": "large_Blog_Image_6_7c53261396",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 899,
+            "height": 1000,
+            "size": 80.51,
+            "sizeInBytes": 80506,
+            "url": "/uploads/large_Blog_Image_6_7c53261396.webp"
+          }
+        },
+        "hash": "Blog_Image_6_7c53261396",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 170.39,
+        "url": "/uploads/Blog_Image_6_7c53261396.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:47.635Z",
+        "updatedAt": "2026-11-27T15:29:47.635Z",
+        "publishedAt": "2026-11-27T15:29:47.635Z"
+      }
+    },
+    {
+      "id": 10,
+      "documentId": "vcivr1r1y0h9e4bmfa45xl92",
+      "title": "5 Signs your team needs outside help",
+      "slug": "5-signs-your-team-needs-outside-help",
+      "summary": null,
+      "authorName": "Jhon Doe",
+      "readingTime": "04 min",
+      "publishedDate": "2025-08-25",
+      "isFeatured": false,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:47.082Z",
+      "updatedAt": "2026-11-27T15:29:47.082Z",
+      "publishedAt": "2026-11-27T15:29:47.094Z",
+      "image": {
+        "id": 10,
+        "documentId": "t8mtdhw0jo9mmum0yf97tict",
+        "name": "Blog-Image-2.webp",
+        "alternativeText": "5 Signs your team needs outside help",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1701,
+        "height": 1892,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Blog-Image-2.webp",
+            "hash": "thumbnail_Blog_Image_2_454a3c9fa7",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 140,
+            "height": 156,
+            "size": 6.21,
+            "sizeInBytes": 6206,
+            "url": "/uploads/thumbnail_Blog_Image_2_454a3c9fa7.webp"
+          },
+          "medium": {
+            "name": "medium_Blog-Image-2.webp",
+            "hash": "medium_Blog_Image_2_454a3c9fa7",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 674,
+            "height": 750,
+            "size": 61.39,
+            "sizeInBytes": 61388,
+            "url": "/uploads/medium_Blog_Image_2_454a3c9fa7.webp"
+          },
+          "small": {
+            "name": "small_Blog-Image-2.webp",
+            "hash": "small_Blog_Image_2_454a3c9fa7",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 450,
+            "height": 500,
+            "size": 36.18,
+            "sizeInBytes": 36176,
+            "url": "/uploads/small_Blog_Image_2_454a3c9fa7.webp"
+          },
+          "large": {
+            "name": "large_Blog-Image-2.webp",
+            "hash": "large_Blog_Image_2_454a3c9fa7",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 899,
+            "height": 1000,
+            "size": 83.63,
+            "sizeInBytes": 83628,
+            "url": "/uploads/large_Blog_Image_2_454a3c9fa7.webp"
+          }
+        },
+        "hash": "Blog_Image_2_454a3c9fa7",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 165.59,
+        "url": "/uploads/Blog_Image_2_454a3c9fa7.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:46.860Z",
+        "updatedAt": "2026-11-27T15:29:46.860Z",
+        "publishedAt": "2026-11-27T15:29:46.860Z"
+      }
+    },
+    {
+      "id": 8,
+      "documentId": "y9wq1q7ritm7daf5b4e8150j",
+      "title": "Consulting isn’t advice it’s alignment",
+      "slug": "consulting-isnt-advice-its-alignment",
+      "summary": null,
+      "authorName": "David Wilson",
+      "readingTime": "04 min",
+      "publishedDate": "2025-08-25",
+      "isFeatured": false,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:46.280Z",
+      "updatedAt": "2026-11-27T15:29:46.280Z",
+      "publishedAt": "2026-11-27T15:29:46.291Z",
+      "image": {
+        "id": 9,
+        "documentId": "krpegzkdmgkc4t41ujix80hx",
+        "name": "Blog-Image-4.webp",
+        "alternativeText": "Consulting isn’t advice it’s alignment",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1701,
+        "height": 1892,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Blog-Image-4.webp",
+            "hash": "thumbnail_Blog_Image_4_ad9eab884a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 140,
+            "height": 156,
+            "size": 3.33,
+            "sizeInBytes": 3332,
+            "url": "/uploads/thumbnail_Blog_Image_4_ad9eab884a.webp"
+          },
+          "medium": {
+            "name": "medium_Blog-Image-4.webp",
+            "hash": "medium_Blog_Image_4_ad9eab884a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 674,
+            "height": 750,
+            "size": 22.28,
+            "sizeInBytes": 22278,
+            "url": "/uploads/medium_Blog_Image_4_ad9eab884a.webp"
+          },
+          "large": {
+            "name": "large_Blog-Image-4.webp",
+            "hash": "large_Blog_Image_4_ad9eab884a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 899,
+            "height": 1000,
+            "size": 31.79,
+            "sizeInBytes": 31792,
+            "url": "/uploads/large_Blog_Image_4_ad9eab884a.webp"
+          },
+          "small": {
+            "name": "small_Blog-Image-4.webp",
+            "hash": "small_Blog_Image_4_ad9eab884a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 450,
+            "height": 500,
+            "size": 13.42,
+            "sizeInBytes": 13422,
+            "url": "/uploads/small_Blog_Image_4_ad9eab884a.webp"
+          }
+        },
+        "hash": "Blog_Image_4_ad9eab884a",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 71.07,
+        "url": "/uploads/Blog_Image_4_ad9eab884a.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:46.044Z",
+        "updatedAt": "2026-11-27T15:29:46.044Z",
+        "publishedAt": "2026-11-27T15:29:46.044Z"
+      }
+    },
+    {
+      "id": 6,
+      "documentId": "dish4kpxtrwlw73hz3phzaic",
+      "title": "What clients actually look for in a firm",
+      "slug": "what-clients-actually-look-for-in-a-firm-2",
+      "summary": null,
+      "authorName": "Kevin Holland",
+      "readingTime": "04 min",
+      "publishedDate": "2025-08-25",
+      "isFeatured": false,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:45.137Z",
+      "updatedAt": "2026-11-27T15:29:45.137Z",
+      "publishedAt": "2026-11-27T15:29:45.144Z",
+      "image": {
+        "id": 8,
+        "documentId": "ignuzlpso0cxfdjocrcjr0r0",
+        "name": "Blog-Image-1.webp",
+        "alternativeText": "What clients actually look for in a firm",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1701,
+        "height": 1892,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Blog-Image-1.webp",
+            "hash": "thumbnail_Blog_Image_1_92fe0300b3",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 140,
+            "height": 156,
+            "size": 5.47,
+            "sizeInBytes": 5468,
+            "url": "/uploads/thumbnail_Blog_Image_1_92fe0300b3.webp"
+          },
+          "large": {
+            "name": "large_Blog-Image-1.webp",
+            "hash": "large_Blog_Image_1_92fe0300b3",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 899,
+            "height": 1000,
+            "size": 61.39,
+            "sizeInBytes": 61392,
+            "url": "/uploads/large_Blog_Image_1_92fe0300b3.webp"
+          },
+          "small": {
+            "name": "small_Blog-Image-1.webp",
+            "hash": "small_Blog_Image_1_92fe0300b3",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 450,
+            "height": 500,
+            "size": 27.97,
+            "sizeInBytes": 27968,
+            "url": "/uploads/small_Blog_Image_1_92fe0300b3.webp"
+          },
+          "medium": {
+            "name": "medium_Blog-Image-1.webp",
+            "hash": "medium_Blog_Image_1_92fe0300b3",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 674,
+            "height": 750,
+            "size": 45.15,
+            "sizeInBytes": 45148,
+            "url": "/uploads/medium_Blog_Image_1_92fe0300b3.webp"
+          }
+        },
+        "hash": "Blog_Image_1_92fe0300b3",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 123.46,
+        "url": "/uploads/Blog_Image_1_92fe0300b3.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:44.905Z",
+        "updatedAt": "2026-11-27T15:29:44.905Z",
+        "publishedAt": "2026-11-27T15:29:44.905Z"
+      }
+    },
+    {
+      "id": 4,
+      "documentId": "sq0r8ixgyjbo7mykwknf4e1j",
+      "title": "Why strategy fails (and how to fix it)",
+      "slug": "why-strategy-fails-and-how-to-fix-it",
+      "summary": null,
+      "authorName": "Micheal Wilson",
+      "readingTime": "04 min",
+      "publishedDate": "2025-08-25",
+      "isFeatured": false,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:44.253Z",
+      "updatedAt": "2026-11-27T15:29:44.253Z",
+      "publishedAt": "2026-11-27T15:29:44.279Z",
+      "image": {
+        "id": 7,
+        "documentId": "x2gnqonhc4kigh79ygg6gg34",
+        "name": "Blog-Image-5.webp",
+        "alternativeText": "Why strategy fails (and how to fix it)",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1701,
+        "height": 1892,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Blog-Image-5.webp",
+            "hash": "thumbnail_Blog_Image_5_0d5577cf28",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 140,
+            "height": 156,
+            "size": 2.86,
+            "sizeInBytes": 2856,
+            "url": "/uploads/thumbnail_Blog_Image_5_0d5577cf28.webp"
+          },
+          "large": {
+            "name": "large_Blog-Image-5.webp",
+            "hash": "large_Blog_Image_5_0d5577cf28",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 899,
+            "height": 1000,
+            "size": 27.04,
+            "sizeInBytes": 27036,
+            "url": "/uploads/large_Blog_Image_5_0d5577cf28.webp"
+          },
+          "medium": {
+            "name": "medium_Blog-Image-5.webp",
+            "hash": "medium_Blog_Image_5_0d5577cf28",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 674,
+            "height": 750,
+            "size": 19.39,
+            "sizeInBytes": 19392,
+            "url": "/uploads/medium_Blog_Image_5_0d5577cf28.webp"
+          },
+          "small": {
+            "name": "small_Blog-Image-5.webp",
+            "hash": "small_Blog_Image_5_0d5577cf28",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 450,
+            "height": 500,
+            "size": 12,
+            "sizeInBytes": 11996,
+            "url": "/uploads/small_Blog_Image_5_0d5577cf28.webp"
+          }
+        },
+        "hash": "Blog_Image_5_0d5577cf28",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 54.4,
+        "url": "/uploads/Blog_Image_5_0d5577cf28.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:44.017Z",
+        "updatedAt": "2026-11-27T15:29:44.017Z",
+        "publishedAt": "2026-11-27T15:29:44.017Z"
+      }
+    },
+    {
+      "id": 2,
+      "documentId": "lensra6hgx9hp5o4cvgilnox",
+      "title": "What clients actually look for in a firm",
+      "slug": "what-clients-actually-look-for-in-a-firm",
+      "summary": null,
+      "authorName": "Tom Holland",
+      "readingTime": "04 min",
+      "publishedDate": "2025-08-25",
+      "isFeatured": false,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:43.508Z",
+      "updatedAt": "2026-11-27T15:29:43.508Z",
+      "publishedAt": "2026-11-27T15:29:43.526Z",
+      "image": {
+        "id": 6,
+        "documentId": "x5e6bx059fudk0vsuv1h1uqx",
+        "name": "Blog-Image-3.webp",
+        "alternativeText": "What clients actually look for in a firm",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1701,
+        "height": 1892,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Blog-Image-3.webp",
+            "hash": "thumbnail_Blog_Image_3_50a1f72829",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 140,
+            "height": 156,
+            "size": 3.7,
+            "sizeInBytes": 3696,
+            "url": "/uploads/thumbnail_Blog_Image_3_50a1f72829.webp"
+          },
+          "small": {
+            "name": "small_Blog-Image-3.webp",
+            "hash": "small_Blog_Image_3_50a1f72829",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 450,
+            "height": 500,
+            "size": 15.67,
+            "sizeInBytes": 15672,
+            "url": "/uploads/small_Blog_Image_3_50a1f72829.webp"
+          },
+          "large": {
+            "name": "large_Blog-Image-3.webp",
+            "hash": "large_Blog_Image_3_50a1f72829",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 899,
+            "height": 1000,
+            "size": 34.19,
+            "sizeInBytes": 34192,
+            "url": "/uploads/large_Blog_Image_3_50a1f72829.webp"
+          },
+          "medium": {
+            "name": "medium_Blog-Image-3.webp",
+            "hash": "medium_Blog_Image_3_50a1f72829",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 674,
+            "height": 750,
+            "size": 24.6,
+            "sizeInBytes": 24600,
+            "url": "/uploads/medium_Blog_Image_3_50a1f72829.webp"
+          }
+        },
+        "hash": "Blog_Image_3_50a1f72829",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 72.25,
+        "url": "/uploads/Blog_Image_3_50a1f72829.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:43.256Z",
+        "updatedAt": "2026-11-27T15:29:43.256Z",
+        "publishedAt": "2026-11-27T15:29:43.256Z"
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": 12,
+      "documentId": "fro0t2fnqommmj1x9vn4urau",
+      "title": "Business Strategy",
+      "slug": "business-strategy",
+      "summary": "Navigate your next move with clarity.",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We help you define where you're going and how to get there.  Our business strategy service gives you the clarity, structure, and direction needed to scale with confidence. Whether you're entering a new market or rethinking your core model, we guide every step."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What you’ll get:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A tailored growth roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Competitor & market insight"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Actionable short- and long-term goals"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Clear KPIs and execution plan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Too many businesses operate without a clear strategy  or worse, with the wrong one. We help you align leadership, operations, and priorities so you can stop reacting and start leading."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Process:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Discovery – Understand your goals, gaps, and challenges"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Research – Analyze your market, trends, and position"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategy Design – Create a clear, customized roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Execution Support – Guide implementation & results tracking"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:42.403Z",
+      "updatedAt": "2026-11-27T15:29:42.403Z",
+      "publishedAt": "2026-11-27T15:29:42.412Z",
+      "icon": {
+        "id": 5,
+        "documentId": "u0fecihvxew4en5x4rrrtrxi",
+        "name": "layers-01.svg",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 40,
+        "height": 40,
+        "formats": null,
+        "hash": "layers_01_c4ee199409",
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 1.39,
+        "url": "/uploads/layers_01_c4ee199409.svg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:42.161Z",
+        "updatedAt": "2026-11-27T15:29:42.161Z",
+        "publishedAt": "2026-11-27T15:29:42.161Z"
+      },
+      "image": {
+        "id": 2,
+        "documentId": "eq3v114fogoswu0jhk44kccd",
+        "name": "Rectangle-6734.webp",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 2006,
+        "height": 1246,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Rectangle-6734.webp",
+            "hash": "thumbnail_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 245,
+            "height": 152,
+            "size": 5.5,
+            "sizeInBytes": 5502,
+            "url": "/uploads/thumbnail_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "large": {
+            "name": "large_Rectangle-6734.webp",
+            "hash": "large_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 1000,
+            "height": 621,
+            "size": 28.82,
+            "sizeInBytes": 28824,
+            "url": "/uploads/large_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "medium": {
+            "name": "medium_Rectangle-6734.webp",
+            "hash": "medium_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 750,
+            "height": 466,
+            "size": 20.82,
+            "sizeInBytes": 20822,
+            "url": "/uploads/medium_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "small": {
+            "name": "small_Rectangle-6734.webp",
+            "hash": "small_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 500,
+            "height": 311,
+            "size": 12.98,
+            "sizeInBytes": 12976,
+            "url": "/uploads/small_Rectangle_6734_b31b0cfd71.webp"
+          }
+        },
+        "hash": "Rectangle_6734_b31b0cfd71",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 71.8,
+        "url": "/uploads/Rectangle_6734_b31b0cfd71.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:32.272Z",
+        "updatedAt": "2026-11-27T15:26:32.272Z",
+        "publishedAt": "2026-11-27T15:26:32.272Z"
+      }
+    },
+    {
+      "id": 10,
+      "documentId": "rb2lmpgqzftbtehzbc4gxbo3",
+      "title": "Operational Consulting",
+      "slug": "operational-consulting",
+      "summary": "Streamline processes, improve performance.",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We help you define where you're going and how to get there.  Our business strategy service gives you the clarity, structure, and direction needed to scale with confidence. Whether you're entering a new market or rethinking your core model, we guide every step."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What you’ll get:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A tailored growth roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Competitor & market insight"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Actionable short- and long-term goals"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Clear KPIs and execution plan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Too many businesses operate without a clear strategy  or worse, with the wrong one. We help you align leadership, operations, and priorities so you can stop reacting and start leading."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Process:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Discovery – Understand your goals, gaps, and challenges"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Research – Analyze your market, trends, and position"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategy Design – Create a clear, customized roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Execution Support – Guide implementation & results tracking"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:42.125Z",
+      "updatedAt": "2026-11-27T15:29:42.125Z",
+      "publishedAt": "2026-11-27T15:29:42.135Z",
+      "icon": {
+        "id": 4,
+        "documentId": "ss5meqrb038uxwkfiz7vni1e",
+        "name": "agreement-02.svg",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 40,
+        "height": 40,
+        "formats": null,
+        "hash": "agreement_02_dafbd3366b",
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 1.58,
+        "url": "/uploads/agreement_02_dafbd3366b.svg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:41.893Z",
+        "updatedAt": "2026-11-27T15:29:41.893Z",
+        "publishedAt": "2026-11-27T15:29:41.893Z"
+      },
+      "image": {
+        "id": 2,
+        "documentId": "eq3v114fogoswu0jhk44kccd",
+        "name": "Rectangle-6734.webp",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 2006,
+        "height": 1246,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Rectangle-6734.webp",
+            "hash": "thumbnail_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 245,
+            "height": 152,
+            "size": 5.5,
+            "sizeInBytes": 5502,
+            "url": "/uploads/thumbnail_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "large": {
+            "name": "large_Rectangle-6734.webp",
+            "hash": "large_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 1000,
+            "height": 621,
+            "size": 28.82,
+            "sizeInBytes": 28824,
+            "url": "/uploads/large_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "medium": {
+            "name": "medium_Rectangle-6734.webp",
+            "hash": "medium_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 750,
+            "height": 466,
+            "size": 20.82,
+            "sizeInBytes": 20822,
+            "url": "/uploads/medium_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "small": {
+            "name": "small_Rectangle-6734.webp",
+            "hash": "small_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 500,
+            "height": 311,
+            "size": 12.98,
+            "sizeInBytes": 12976,
+            "url": "/uploads/small_Rectangle_6734_b31b0cfd71.webp"
+          }
+        },
+        "hash": "Rectangle_6734_b31b0cfd71",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 71.8,
+        "url": "/uploads/Rectangle_6734_b31b0cfd71.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:32.272Z",
+        "updatedAt": "2026-11-27T15:26:32.272Z",
+        "publishedAt": "2026-11-27T15:26:32.272Z"
+      }
+    },
+    {
+      "id": 8,
+      "documentId": "h9ds2bnesotulxqdxsr67z1x",
+      "title": "Financial Advisory",
+      "slug": "financial-advisory",
+      "summary": "Optimize costs, drive profitability.",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We help you define where you're going and how to get there.  Our business strategy service gives you the clarity, structure, and direction needed to scale with confidence. Whether you're entering a new market or rethinking your core model, we guide every step."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What you’ll get:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A tailored growth roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Competitor & market insight"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Actionable short- and long-term goals"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Clear KPIs and execution plan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Too many businesses operate without a clear strategy  or worse, with the wrong one. We help you align leadership, operations, and priorities so you can stop reacting and start leading."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Process:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Discovery – Understand your goals, gaps, and challenges"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Research – Analyze your market, trends, and position"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategy Design – Create a clear, customized roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Execution Support – Guide implementation & results tracking"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:41.858Z",
+      "updatedAt": "2026-11-27T15:29:41.858Z",
+      "publishedAt": "2026-11-27T15:29:41.867Z",
+      "icon": {
+        "id": 3,
+        "documentId": "o0fwqiipjsi6desgselea0wn",
+        "name": "money-bag-02.svg",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 40,
+        "height": 40,
+        "formats": null,
+        "hash": "money_bag_02_92a4310b64",
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 1.69,
+        "url": "/uploads/money_bag_02_92a4310b64.svg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:29:41.628Z",
+        "updatedAt": "2026-11-27T15:29:41.628Z",
+        "publishedAt": "2026-11-27T15:29:41.628Z"
+      },
+      "image": {
+        "id": 2,
+        "documentId": "eq3v114fogoswu0jhk44kccd",
+        "name": "Rectangle-6734.webp",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 2006,
+        "height": 1246,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Rectangle-6734.webp",
+            "hash": "thumbnail_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 245,
+            "height": 152,
+            "size": 5.5,
+            "sizeInBytes": 5502,
+            "url": "/uploads/thumbnail_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "large": {
+            "name": "large_Rectangle-6734.webp",
+            "hash": "large_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 1000,
+            "height": 621,
+            "size": 28.82,
+            "sizeInBytes": 28824,
+            "url": "/uploads/large_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "medium": {
+            "name": "medium_Rectangle-6734.webp",
+            "hash": "medium_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 750,
+            "height": 466,
+            "size": 20.82,
+            "sizeInBytes": 20822,
+            "url": "/uploads/medium_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "small": {
+            "name": "small_Rectangle-6734.webp",
+            "hash": "small_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 500,
+            "height": 311,
+            "size": 12.98,
+            "sizeInBytes": 12976,
+            "url": "/uploads/small_Rectangle_6734_b31b0cfd71.webp"
+          }
+        },
+        "hash": "Rectangle_6734_b31b0cfd71",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 71.8,
+        "url": "/uploads/Rectangle_6734_b31b0cfd71.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:32.272Z",
+        "updatedAt": "2026-11-27T15:26:32.272Z",
+        "publishedAt": "2026-11-27T15:26:32.272Z"
+      }
+    },
+    {
+      "id": 6,
+      "documentId": "y2yqomak24t37nu8amu42zb5",
+      "title": "Digital Transformation",
+      "slug": "digital-transformation",
+      "summary": "Modernize how your business works.",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We help you define where you're going and how to get there.  Our business strategy service gives you the clarity, structure, and direction needed to scale with confidence. Whether you're entering a new market or rethinking your core model, we guide every step."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What you’ll get:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A tailored growth roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Competitor & market insight"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Actionable short- and long-term goals"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Clear KPIs and execution plan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Too many businesses operate without a clear strategy  or worse, with the wrong one. We help you align leadership, operations, and priorities so you can stop reacting and start leading."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Process:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Discovery – Understand your goals, gaps, and challenges"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Research – Analyze your market, trends, and position"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategy Design – Create a clear, customized roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Execution Support – Guide implementation & results tracking"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:41.561Z",
+      "updatedAt": "2026-11-27T15:29:41.561Z",
+      "publishedAt": "2026-11-27T15:29:41.568Z",
+      "icon": {
+        "id": 1,
+        "documentId": "op5vxpwtu7lvjbkmtcir8xod",
+        "name": "money-exchange-03.svg",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 40,
+        "height": 40,
+        "formats": null,
+        "hash": "money_exchange_03_3ea86c4b5a",
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 1.34,
+        "url": "/uploads/money_exchange_03_3ea86c4b5a.svg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:31.568Z",
+        "updatedAt": "2026-11-27T15:26:31.568Z",
+        "publishedAt": "2026-11-27T15:26:31.569Z"
+      },
+      "image": {
+        "id": 2,
+        "documentId": "eq3v114fogoswu0jhk44kccd",
+        "name": "Rectangle-6734.webp",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 2006,
+        "height": 1246,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Rectangle-6734.webp",
+            "hash": "thumbnail_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 245,
+            "height": 152,
+            "size": 5.5,
+            "sizeInBytes": 5502,
+            "url": "/uploads/thumbnail_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "large": {
+            "name": "large_Rectangle-6734.webp",
+            "hash": "large_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 1000,
+            "height": 621,
+            "size": 28.82,
+            "sizeInBytes": 28824,
+            "url": "/uploads/large_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "medium": {
+            "name": "medium_Rectangle-6734.webp",
+            "hash": "medium_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 750,
+            "height": 466,
+            "size": 20.82,
+            "sizeInBytes": 20822,
+            "url": "/uploads/medium_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "small": {
+            "name": "small_Rectangle-6734.webp",
+            "hash": "small_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 500,
+            "height": 311,
+            "size": 12.98,
+            "sizeInBytes": 12976,
+            "url": "/uploads/small_Rectangle_6734_b31b0cfd71.webp"
+          }
+        },
+        "hash": "Rectangle_6734_b31b0cfd71",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 71.8,
+        "url": "/uploads/Rectangle_6734_b31b0cfd71.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:32.272Z",
+        "updatedAt": "2026-11-27T15:26:32.272Z",
+        "publishedAt": "2026-11-27T15:26:32.272Z"
+      }
+    },
+    {
+      "id": 4,
+      "documentId": "oqt3k7dp9z5140qtf62mtvxn",
+      "title": "Organizational Change",
+      "slug": "organizational-change",
+      "summary": "Lead with clarity.",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We help you define where you're going and how to get there.  Our business strategy service gives you the clarity, structure, and direction needed to scale with confidence. Whether you're entering a new market or rethinking your core model, we guide every step."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What you’ll get:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A tailored growth roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Competitor & market insight"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Actionable short- and long-term goals"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Clear KPIs and execution plan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Too many businesses operate without a clear strategy  or worse, with the wrong one. We help you align leadership, operations, and priorities so you can stop reacting and start leading."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Process:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Discovery – Understand your goals, gaps, and challenges"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Research – Analyze your market, trends, and position"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategy Design – Create a clear, customized roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Execution Support – Guide implementation & results tracking"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:29:41.536Z",
+      "updatedAt": "2026-11-27T15:29:41.536Z",
+      "publishedAt": "2026-11-27T15:29:41.549Z",
+      "icon": {
+        "id": 1,
+        "documentId": "op5vxpwtu7lvjbkmtcir8xod",
+        "name": "money-exchange-03.svg",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 40,
+        "height": 40,
+        "formats": null,
+        "hash": "money_exchange_03_3ea86c4b5a",
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 1.34,
+        "url": "/uploads/money_exchange_03_3ea86c4b5a.svg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:31.568Z",
+        "updatedAt": "2026-11-27T15:26:31.568Z",
+        "publishedAt": "2026-11-27T15:26:31.569Z"
+      },
+      "image": {
+        "id": 2,
+        "documentId": "eq3v114fogoswu0jhk44kccd",
+        "name": "Rectangle-6734.webp",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 2006,
+        "height": 1246,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Rectangle-6734.webp",
+            "hash": "thumbnail_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 245,
+            "height": 152,
+            "size": 5.5,
+            "sizeInBytes": 5502,
+            "url": "/uploads/thumbnail_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "large": {
+            "name": "large_Rectangle-6734.webp",
+            "hash": "large_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 1000,
+            "height": 621,
+            "size": 28.82,
+            "sizeInBytes": 28824,
+            "url": "/uploads/large_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "medium": {
+            "name": "medium_Rectangle-6734.webp",
+            "hash": "medium_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 750,
+            "height": 466,
+            "size": 20.82,
+            "sizeInBytes": 20822,
+            "url": "/uploads/medium_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "small": {
+            "name": "small_Rectangle-6734.webp",
+            "hash": "small_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 500,
+            "height": 311,
+            "size": 12.98,
+            "sizeInBytes": 12976,
+            "url": "/uploads/small_Rectangle_6734_b31b0cfd71.webp"
+          }
+        },
+        "hash": "Rectangle_6734_b31b0cfd71",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 71.8,
+        "url": "/uploads/Rectangle_6734_b31b0cfd71.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:32.272Z",
+        "updatedAt": "2026-11-27T15:26:32.272Z",
+        "publishedAt": "2026-11-27T15:26:32.272Z"
+      }
+    },
+    {
+      "id": 2,
+      "documentId": "xf1pe9v7hwn0yxbngu1taqn3",
+      "title": "Market Positioning",
+      "slug": "market-positioning",
+      "summary": "Stand out. Stay relevant.",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We help you define where you're going and how to get there.  Our business strategy service gives you the clarity, structure, and direction needed to scale with confidence. Whether you're entering a new market or rethinking your core model, we guide every step."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What you’ll get:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A tailored growth roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Competitor & market insight"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Actionable short- and long-term goals"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Clear KPIs and execution plan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Too many businesses operate without a clear strategy  or worse, with the wrong one. We help you align leadership, operations, and priorities so you can stop reacting and start leading."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Process:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Discovery – Understand your goals, gaps, and challenges"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Research – Analyze your market, trends, and position"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategy Design – Create a clear, customized roadmap"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Execution Support – Guide implementation & results tracking"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-27T15:26:32.496Z",
+      "updatedAt": "2026-11-27T15:26:32.496Z",
+      "publishedAt": "2026-11-27T15:29:41.518Z",
+      "icon": {
+        "id": 1,
+        "documentId": "op5vxpwtu7lvjbkmtcir8xod",
+        "name": "money-exchange-03.svg",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 40,
+        "height": 40,
+        "formats": null,
+        "hash": "money_exchange_03_3ea86c4b5a",
+        "ext": ".svg",
+        "mime": "image/svg+xml",
+        "size": 1.34,
+        "url": "/uploads/money_exchange_03_3ea86c4b5a.svg",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:31.568Z",
+        "updatedAt": "2026-11-27T15:26:31.568Z",
+        "publishedAt": "2026-11-27T15:26:31.569Z"
+      },
+      "image": {
+        "id": 2,
+        "documentId": "eq3v114fogoswu0jhk44kccd",
+        "name": "Rectangle-6734.webp",
+        "alternativeText": "",
+        "caption": null,
+        "focalPoint": null,
+        "width": 2006,
+        "height": 1246,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_Rectangle-6734.webp",
+            "hash": "thumbnail_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 245,
+            "height": 152,
+            "size": 5.5,
+            "sizeInBytes": 5502,
+            "url": "/uploads/thumbnail_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "large": {
+            "name": "large_Rectangle-6734.webp",
+            "hash": "large_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 1000,
+            "height": 621,
+            "size": 28.82,
+            "sizeInBytes": 28824,
+            "url": "/uploads/large_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "medium": {
+            "name": "medium_Rectangle-6734.webp",
+            "hash": "medium_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 750,
+            "height": 466,
+            "size": 20.82,
+            "sizeInBytes": 20822,
+            "url": "/uploads/medium_Rectangle_6734_b31b0cfd71.webp"
+          },
+          "small": {
+            "name": "small_Rectangle-6734.webp",
+            "hash": "small_Rectangle_6734_b31b0cfd71",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 500,
+            "height": 311,
+            "size": 12.98,
+            "sizeInBytes": 12976,
+            "url": "/uploads/small_Rectangle_6734_b31b0cfd71.webp"
+          }
+        },
+        "hash": "Rectangle_6734_b31b0cfd71",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 71.8,
+        "url": "/uploads/Rectangle_6734_b31b0cfd71.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T15:26:32.272Z",
+        "updatedAt": "2026-11-27T15:26:32.272Z",
+        "publishedAt": "2026-11-27T15:26:32.272Z"
+      }
+    }
+  ]
+}

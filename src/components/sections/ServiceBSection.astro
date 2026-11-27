@@ -1,0 +1,46 @@
+---
+import ServiceCard from '../cards/ServiceCard.astro';
+import { getServices } from '../../lib/strapi';
+import EmptyState from '../cms/EmptyState.astro';
+
+const services = await getServices({ limit: 4 });
+---
+
+<section class="service-b-section">
+  <div data-w-id="a6fe403e-c44f-e7c1-d7af-217b5dac6850" class="scroll-container-b">
+    <div class="sticky-block align-center mobile">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="our-service-b-content">
+          <div class="section-header-content flex-horizontal align-bottom">
+            <div class="section-header-block">
+              <div class="section-tag-block bottom-28px">
+                <div class="tag-circle"></div>
+                <div class="section-tag-text">What We Do</div>
+              </div>
+              <div class="header-block width-655px">
+                <h2 class="section-header"><span class="span-text is-one">Tailored solutions,</span> <span class="main-span _1">measurable impact</span></h2>
+              </div>
+            </div>
+            <div data-w-id="096715ba-67fe-2ec3-0a29-ca05828f04bb" style="opacity:0;-webkit-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="button-block">
+              <a href="/service" class="primary-button outlined---black w-inline-block">
+                <div class="button-bg black"></div>
+                <div class="button-text">View all service</div>
+              </a>
+            </div>
+          </div>
+          <div class="our-service-b-cms-wrap w-dyn-list">
+            {services.length > 0 ? (
+              <div role="list" class="our-service-b-cms-list w-dyn-items">
+                {services.map((item) => (
+                  <ServiceCard service={item} itemClass="our-service-b-cms-item" iconAlt="Service Card Icon" large />
+                ))}
+              </div>
+            ) : (
+              <EmptyState />
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

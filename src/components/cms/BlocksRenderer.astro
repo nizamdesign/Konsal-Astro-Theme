@@ -1,0 +1,90 @@
+---
+/**
+ * Renders Strapi "Blocks" rich text as plain HTML, so the template's
+ * `.w-richtext` styles apply exactly as they do to Webflow rich text.
+ */
+import type { BlocksInlineNode, BlocksNode } from '../../lib/strapi';
+import { mediaUrl } from '../../lib/strapi';
+
+interface Props {
+  nodes: (BlocksNode | BlocksInlineNode)[] | null | undefined;
+}
+
+const { nodes = [] } = Astro.props;
+
+const isInline = (node: BlocksNode | BlocksInlineNode): node is BlocksInlineNode =>
+  node.type === 'text' || node.type === 'link';
+---
+
+{
+  (nodes ?? []).map((node) => {
+    if (isInline(node)) {
+      if (node.type === 'link') {
+        return (
+          <a href={node.url}>
+            <Astro.self nodes={node.children} />
+          </a>
+        );
+      }
+      let text: any = node.text;
+      if (node.code) text = <code>{text}</code>;
+      if (node.strikethrough) text = <s>{text}</s>;
+      if (node.underline) text = <u>{text}</u>;
+      if (node.italic) text = <em>{text}</em>;
+      if (node.bold) text = <strong>{text}</strong>;
+      return text;
+    }
+    switch (node.type) {
+      case 'heading': {
+        const Heading = `h${node.level ?? 2}`;
+        return (
+          <Heading>
+            <Astro.self nodes={node.children} />
+          </Heading>
+        );
+      }
+      case 'list': {
+        const List = node.format === 'ordered' ? 'ol' : 'ul';
+        return (
+          <List role="list">
+            <Astro.self nodes={node.children} />
+          </List>
+        );
+      }
+      case 'list-item':
+        return (
+          <li>
+            <Astro.self nodes={node.children} />
+          </li>
+        );
+      case 'quote':
+        return (
+          <blockquote>
+            <Astro.self nodes={node.children} />
+          </blockquote>
+        );
+      case 'code':
+        return (
+          <pre>
+            <code>
+              <Astro.self nodes={node.children} />
+            </code>
+          </pre>
+        );
+      case 'image':
+        return node.image ? (
+          <figure class="w-richtext-figure-type-image w-richtext-align-center">
+            <div>
+              <img src={mediaUrl(node.image.url)} alt={node.image.alternativeText ?? ''} loading="lazy" />
+            </div>
+          </figure>
+        ) : null;
+      default:
+        return (
+          <p>
+            <Astro.self nodes={node.children} />
+          </p>
+        );
+    }
+  })
+}

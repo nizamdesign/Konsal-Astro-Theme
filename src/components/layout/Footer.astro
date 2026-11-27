@@ -1,0 +1,70 @@
+---
+import config from '../../config/config.json';
+import menu from '../../config/menu.json';
+import { currentAttrs } from '../../lib/links';
+
+const { site, social, credits } = config;
+const path = Astro.url.pathname;
+---
+
+<section class="footer-section">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="footer-content-block relative">
+      <div data-w-id="b5f7bcf3-5f0c-c1ed-566b-a1002d843899" class="footer-top-contents">
+        <a {...currentAttrs('/', path, 'footer-brand-link w-inline-block')}><img src={site.footer_logo} loading="lazy" alt={site.footer_logo_alt} class="footer-brand-image" /></a>
+        <div class="footer-community-block">
+          <div class="body-text-default">{social.label}</div>
+          <div class="commmunity-links-wrap">
+            <a id="w-node-b5f7bcf3-5f0c-c1ed-566b-a1002d8438a0-2d843896" href={social.x} target="_blank" rel="noopener" aria-label="X" class="community-link-block w-inline-block">
+              <div aria-label="community-icon" class="community-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 21 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16.368 0H19.4202L12.7535 7.21556L20.625 17H14.4403L9.62098 11.0689L4.07882 17H1.02661L8.1752 9.29333L0.625 0H6.97038L11.3479 5.44L16.368 0ZM15.2836 15.2622H16.9704L6.04669 1.62444H4.1993L15.2836 15.2622Z" fill="currentColor"></path>
+                </svg></div>
+            </a>
+            <a href={social.facebook} target="_blank" rel="noopener" aria-label="Facebook" class="community-link-block w-inline-block">
+              <div aria-label="community-icon" class="community-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 11 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.2197 10.6068L10.738 7.19417H7.496V4.97959C7.496 4.04596 7.94886 3.13592 9.40098 3.13592H10.875V0.230583C10.875 0.230583 9.53726 1.49012e-08 8.25833 1.49012e-08C5.5882 1.49012e-08 3.84304 1.63437 3.84304 4.5932V7.19417H0.875V10.6068H3.84304V18.8566C4.43817 18.9509 5.04815 19 5.66952 19C6.29089 19 6.90087 18.9509 7.496 18.8566V10.6068H10.2197Z" fill="currentColor"></path>
+                </svg></div>
+            </a>
+            <a href={social.instagram} target="_blank" rel="noopener" aria-label="Instagram" class="community-link-block w-inline-block">
+              <div aria-label="community-icon" class="community-icon w-embed"><svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3.375 12.5C3.375 8.02166 3.375 5.78249 4.76624 4.39124C6.15749 3 8.39666 3 12.875 3C17.3533 3 19.5925 3 20.9838 4.39124C22.375 5.78249 22.375 8.02166 22.375 12.5C22.375 16.9783 22.375 19.2175 20.9838 20.6088C19.5925 22 17.3533 22 12.875 22C8.39666 22 6.15749 22 4.76624 20.6088C3.375 19.2175 3.375 16.9783 3.375 12.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+                  <path d="M17.375 12.5C17.375 14.9853 15.3603 17 12.875 17C10.3897 17 8.375 14.9853 8.375 12.5C8.375 10.0147 10.3897 8 12.875 8C15.3603 8 17.375 10.0147 17.375 12.5Z" stroke="#1A1A1A" stroke-width="1.5"></path>
+                  <path d="M18.384 7H18.375" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg></div>
+            </a>
+            <a href={social.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn" class="community-link-block w-inline-block">
+              <div aria-label="community-icon" class="community-icon w-embed"><svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9.6864 9.48945V15.5195H6.32031V4.94627H9.52119V6.88744H9.63821C9.87225 6.24038 10.2715 5.73329 10.836 5.36617C11.4004 4.99445 12.0727 4.80859 12.8529 4.80859C13.5963 4.80859 14.241 4.97609 14.7871 5.3111C15.3378 5.64151 15.7646 6.10501 16.0675 6.70159C16.375 7.29358 16.5264 7.98653 16.5218 8.78044V15.5195H13.1557V9.44126C13.1603 8.85386 13.0112 8.39495 12.7083 8.06454C12.41 7.73413 11.9947 7.56892 11.4624 7.56892C11.109 7.56892 10.797 7.64693 10.5262 7.80296C10.26 7.9544 10.0535 8.17238 9.90667 8.45691C9.76441 8.74143 9.69098 9.08561 9.6864 9.48945Z" fill="currentColor"></path>
+                  <path d="M0.814739 15.52V4.94681H4.18082V15.52H0.814739ZM2.50122 3.71465C2.02855 3.71465 1.62242 3.55862 1.28282 3.24656C0.943233 2.92991 0.773438 2.54902 0.773438 2.10388C0.773438 1.66333 0.943233 1.28703 1.28282 0.974969C1.62242 0.658323 2.02855 0.5 2.50122 0.5C2.97849 0.5 3.38462 0.658323 3.71962 0.974969C4.05921 1.28703 4.22901 1.66333 4.22901 2.10388C4.22901 2.54902 4.05921 2.92991 3.71962 3.24656C3.38462 3.55862 2.97849 3.71465 2.50122 3.71465Z" fill="currentColor"></path>
+                </svg></div>
+            </a>
+          </div>
+        </div>
+        <div class="footer-page-links">
+          {
+            menu.footer.map((column) => (
+              <div class="footer-links-wrap">
+                {column.map((link) => (
+                  <a {...currentAttrs(link.url, path, 'footer-link-block w-inline-block')}>
+                    <div class="footer-link-text">{link.label}</div>
+                  </a>
+                ))}
+              </div>
+            ))
+          }
+        </div>
+      </div>
+      <div data-w-id="b5f7bcf3-5f0c-c1ed-566b-a1002d8438d2" class="footer-liner"></div>
+      <div data-w-id="b5f7bcf3-5f0c-c1ed-566b-a1002d8438d3" class="footer-bottom-content">
+        {
+          credits.map((credit) => (
+            <div class="body-text-default">
+              {credit.prefix} <a href={credit.url} target="_blank" rel="noopener" class="footer-span">{credit.label}</a>
+            </div>
+          ))
+        }
+      </div>
+      <div data-w-id="b5f7bcf3-5f0c-c1ed-566b-a1002d8438dc" class="footer-brand-block"><img src={site.footer_wordmark} loading="lazy" alt={site.footer_wordmark_alt} class="footer-brand-text-image" /></div>
+    </div>
+  </div>
+</section>

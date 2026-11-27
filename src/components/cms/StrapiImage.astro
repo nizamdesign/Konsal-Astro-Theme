@@ -1,0 +1,31 @@
+---
+import type { StrapiMedia } from '../../lib/strapi';
+import { mediaSrcset, mediaUrl } from '../../lib/strapi';
+
+interface Props {
+  media: StrapiMedia | null | undefined;
+  class?: string;
+  /** Fallback alt text when the upload has none. */
+  alt?: string;
+  sizes?: string;
+  loading?: 'lazy' | 'eager';
+}
+
+const { media, class: className, alt = '', sizes, loading = 'lazy' } = Astro.props;
+const srcset = media ? mediaSrcset(media) : undefined;
+---
+
+{
+  media && (
+    <img
+      src={mediaUrl(media.url)}
+      srcset={srcset}
+      sizes={srcset ? sizes : undefined}
+      width={media.width ?? undefined}
+      height={media.height ?? undefined}
+      loading={loading}
+      alt={media.alternativeText || alt}
+      class={className}
+    />
+  )
+}

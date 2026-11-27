@@ -1,0 +1,41 @@
+---
+import BlogCard from '../cards/BlogCard.astro';
+import { getBlogs } from '../../lib/strapi';
+import EmptyState from '../cms/EmptyState.astro';
+
+interface Props {
+  /** Slug of the post being read, left out of the list. */
+  currentSlug: string;
+}
+
+const blogs = await getBlogs({ excludeSlug: Astro.props.currentSlug, limit: 3 });
+---
+
+<section class="related-blog-section">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="related-blog-content-block">
+      <div class="section-header-block flex-verticle-center">
+        <div class="section-tag-block bottom-28px">
+          <div class="tag-circle"></div>
+          <div class="section-tag-text">More blog</div>
+        </div>
+        <div class="header-block">
+          <h2 class="section-header"><span class="span-text is-one">Related</span> <span class="main-span _1">blog</span></h2>
+        </div>
+      </div>
+      <div class="related-blog-cms-block">
+        <div class="blog-b-cms-list-wrap w-dyn-list">
+          {blogs.length > 0 ? (
+            <div role="list" class="blog-b-cms-list w-dyn-items">
+              {blogs.map((item) => (
+                <BlogCard blog={item} itemClass="blog-b-cms-list-item" variant="split" wId="efb9b79f-e1df-0564-dde0-9dff62f9cc9d" imageAlt="Blog Image" />
+              ))}
+            </div>
+          ) : (
+            <EmptyState />
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

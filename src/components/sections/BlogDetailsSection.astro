@@ -1,0 +1,47 @@
+---
+import BlocksRenderer from '../cms/BlocksRenderer.astro';
+import StrapiImage from '../cms/StrapiImage.astro';
+import type { Blog } from '../../lib/strapi';
+import { formatDate } from '../../lib/strapi';
+
+interface Props {
+  blog: Blog;
+}
+
+const { blog } = Astro.props;
+---
+
+<section class="blog-details-section">
+  <div class="navbar-spacer"></div>
+  <div class="w-layout-blockcontainer main-container min-width w-container">
+    <div class="blog-details-content-block">
+      <div class="blog-details-header-content">
+        <div data-w-id="f7e04773-14d2-bfc3-b5d3-a6a7fd4f8e8a" style="-webkit-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="header-block">
+          <h2 class="display-header">{blog.title}</h2>
+        </div>
+      </div>
+      <div class="blog-overview-block">
+        <div data-w-id="f7e04773-14d2-bfc3-b5d3-a6a7fd4f8e8d" style="-webkit-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blogs-details-image-block"><StrapiImage media={blog.image} class="blog-details-image" loading="eager" /></div>
+        <div data-w-id="1b1db166-785d-1523-11d7-5e27934881de" style="opacity:0;-webkit-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="blog-overview-card">
+          <div class="blog-overview-grid">
+            <div class="blog-overview-item">
+              <div class="body-text-small grey">Author:</div>
+              <div class="blog-overview-text">{blog.authorName}</div>
+            </div>
+            <div class="blog-overview-item">
+              <div class="body-text-small grey">Published:</div>
+              <div class="blog-overview-text">{blog.publishedDate && formatDate(blog.publishedDate)}</div>
+            </div>
+            <div class="blog-overview-item">
+              <div class="body-text-small grey">Reading Time:</div>
+              <div class="blog-overview-text">{blog.readingTime}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="blog-rich-text-wrap">
+        <div data-w-id="5469a303-8921-3f43-6e22-515c8de7e097" style="-webkit-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-rich-text-block w-richtext"><BlocksRenderer nodes={blog.content} /></div>
+      </div>
+    </div>
+  </div>
+</section>

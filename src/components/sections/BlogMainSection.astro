@@ -1,0 +1,61 @@
+---
+import BlogCard from '../cards/BlogCard.astro';
+import EmptyState from '../cms/EmptyState.astro';
+import StrapiImage from '../cms/StrapiImage.astro';
+import { getBlogs } from '../../lib/strapi';
+
+const featured = await getBlogs({ featured: true, limit: 1 });
+const blogs = await getBlogs({ featured: false });
+const sizes = '(max-width: 767px) 100vw, (max-width: 991px) 727.34375px, 939.0056762695312px';
+---
+
+<section class="blog-main-section">
+  <div class="w-layout-blockcontainer main-container width-small w-container">
+    <div class="blog-main-content-block">
+      <div class="featured-blog-cms-wrapper w-dyn-list">
+        {featured.length > 0 ? (
+          <div role="list" class="featured-blog-cms-list w-dyn-items">
+            {featured.map((item) => (
+              <div role="listitem" class="featured-blog-cms-block w-dyn-item">
+                  <div data-w-id="dab70516-653f-da6d-7679-0166b0127cc3" style="-webkit-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="featured-blog-card">
+                    <div class="featured-blog-card-content">
+                      <div class="featured-blog-main-content">
+                        <div class="section-tag-block">
+                          <div class="tag-circle"></div>
+                          <div class="section-tag-text">Featured blog</div>
+                        </div>
+                        <div data-w-id="6272db8e-e0dc-4caa-7332-b49056419da1" style="-webkit-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="featured-blog-text-content">
+                          <a href={`/blogs/${item.slug}`} class="link-block is-text-animate w-inline-block">
+                            <div class="text-large">{item.title}</div>
+                          </a>
+                          <div class="body-text-default">{item.summary}</div>
+                        </div>
+                        <a data-w-id="dcb3edac-d27b-06fe-b7a0-5387522424c9" href={`/blogs/${item.slug}`} class="link-block w-inline-block">
+                          <div class="body-text-default color-black">Learn more</div><img src="/images/arrow-right.svg" loading="lazy" alt="arrow-right">
+                          <div style="width:0%" class="link-liner"></div>
+                        </a>
+                      </div>
+                      <a href={`/blogs/${item.slug}`} class="feautured-blog-image-block w-inline-block"><StrapiImage media={item.image} alt="Featured Blog Image" sizes={sizes} class="featured-blog-image" /></a>
+                    </div>
+                  </div>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <EmptyState />
+        )}
+      </div>
+      <div class="blog-main-cms-wrap w-dyn-list">
+        {blogs.length > 0 ? (
+          <div role="list" class="blog-main-cms-list w-dyn-items">
+            {blogs.map((item) => (
+              <BlogCard blog={item} itemClass="blog-main-cms-item" variant="split" wId="0add7751-2ef1-e844-ac03-dfbbf47c38f9" imageAlt="Blog Image" animate />
+            ))}
+          </div>
+        ) : (
+          <EmptyState />
+        )}
+      </div>
+    </div>
+  </div>
+</section>

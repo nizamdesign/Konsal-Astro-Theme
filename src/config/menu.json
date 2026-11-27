@@ -1,0 +1,68 @@
+{
+  "header": {
+    "nav_button": { "label": "Get started", "url": "#" },
+    "primary": [
+      { "label": "Home", "url": "/" },
+      { "label": "About", "url": "/about" },
+      { "label": "Service", "url": "/service" }
+    ],
+    "dropdown": {
+      "label": "Pages",
+      "groups": [
+        {
+          "title": "Pages",
+          "links": [
+            { "label": "Home V1", "url": "/" },
+            { "label": "Home V2", "url": "/home-v2" },
+            { "label": "About", "url": "/about" },
+            { "label": "Service", "url": "/service" },
+            { "label": "Blog", "url": "/blog" },
+            { "label": "Contact V1", "url": "/contact-v1" },
+            { "label": "Contact V2", "url": "/contact-v2" }
+          ]
+        },
+        {
+          "title": "Details",
+          "links": [
+            { "label": "Blog Details", "url": "/blogs/how-to-turn-discovery-calls-into-loyal-clients" },
+            { "label": "Service Details", "url": "/services/business-strategy" }
+          ]
+        },
+        {
+          "title": "Utility",
+          "links": [
+            { "label": "Style Guide", "url": "/style-guide" },
+            { "label": "License", "url": "/license" },
+            { "label": "Changelog", "url": "/changelog" },
+            { "label": "401", "url": "/401" },
+            { "label": "404", "url": "/404" }
+          ]
+        }
+      ]
+    },
+    "secondary": [{ "label": "Blogs", "url": "/blog" }],
+    "menu_button": { "label": "Get started", "url": "/contact-v1" }
+  },
+  "footer": [
+    [
+      { "label": "Home V1", "url": "/" },
+      { "label": "Home V2", "url": "/home-v2" },
+      { "label": "About us", "url": "/about" },
+      { "label": "Service", "url": "/service" }
+    ],
+    [
+      { "label": "Blogs", "url": "/blog" },
+      { "label": "Contact V1", "url": "/contact-v1" },
+      { "label": "Contact V2", "url": "/contact-v2" },
+      { "label": "Blog Details", "url": "/blogs/the-real-roi-of-business-consulting" },
+      { "label": "Service Details", "url": "/services/business-strategy" }
+    ],
+    [
+      { "label": "Style guide", "url": "/style-guide" },
+      { "label": "Changelog", "url": "/changelog" },
+      { "label": "Licenses", "url": "/license" },
+      { "label": "404", "url": "/404" },
+      { "label": "401", "url": "/401" }
+    ]
+  ]
+}

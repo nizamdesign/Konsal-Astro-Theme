@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/layout/Navbar.astro';
+import Footer from '../components/layout/Footer.astro';
+import ContactHeroSection from '../components/sections/ContactHeroSection.astro';
+import ContactSection from '../components/sections/ContactSection.astro';
+import CtaSection from '../components/sections/CtaSection.astro';
+---
+
+<BaseLayout
+  wfPage="688ac5b580595ffc89cb29db"
+  title="Konsal - Webflow HTML website template"
+  description="Konsal is a modern Webflow HTML website template designed for consulting firms, financial advisors, and professional services. Fully responsive, SEO-friendly, and easy to customize for a polished online presence."
+>
+  <div class="page-wrapper">
+    <Navbar />
+    <div class="page-wrapper">
+      <ContactHeroSection />
+      <ContactSection />
+      <CtaSection />
+    </div>
+    <Footer />
+  </div>
+</BaseLayout>

@@ -1,0 +1,61 @@
+---
+import type { Blog } from '../../lib/strapi';
+import StrapiImage from '../cms/StrapiImage.astro';
+
+interface Props {
+  blog: Blog;
+  /** Class on the list item wrapper (differs per section in the template). */
+  itemClass: string;
+  /**
+   * `link`: the whole card is one link (Home V1, About).
+   * `split`: image and title are separate links (Home V2, Blog, Related).
+   */
+  variant: 'link' | 'split';
+  /** Webflow interaction id that drives the hover animation of this list. */
+  wId: string;
+  /** Adds the `animate` image class used by some lists. */
+  animate?: boolean;
+  imageAlt?: string;
+}
+
+const { blog, itemClass, variant, wId, animate = false, imageAlt = '' } = Astro.props;
+const href = `/blogs/${blog.slug}`;
+const sizes = '(max-width: 767px) 100vw, (max-width: 991px) 727.34375px, 939.0056762695312px';
+const imageClass = animate ? 'blog-card-image animate' : 'blog-card-image';
+const buttonStyle =
+  '-webkit-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)';
+---
+
+<div role="listitem" class={`${itemClass} w-dyn-item`}>
+  {
+    variant === 'link' ? (
+      <a data-w-id={wId} href={href} class="blog-card w-inline-block">
+        <div class="blog-card-content">
+          <div class="blog-card-image-block">
+            <StrapiImage media={blog.image} alt={imageAlt} sizes={sizes} class={imageClass} />
+            <div style={buttonStyle} class="blog-button-block">
+              <div class="button-text">View</div>
+            </div>
+          </div>
+          <div class="blog-text-content">
+            <div class="text-small">{blog.title}</div>
+          </div>
+        </div>
+      </a>
+    ) : (
+      <div class="blog-card">
+        <div class="blog-card-content">
+          <a data-w-id={wId} href={href} class="blog-card-image-block w-inline-block">
+            <StrapiImage media={blog.image} alt={imageAlt} sizes={sizes} class={imageClass} />
+            <div style={buttonStyle} class="blog-button-block">
+              <div class="button-text">View</div>
+            </div>
+          </a>
+          <a href={href} class="blog-text-content w-inline-block">
+            <div class="text-small">{blog.title}</div>
+          </a>
+        </div>
+      </div>
+    )
+  }
+</div>

@@ -1,0 +1,36 @@
+---
+import BlogCard from '../cards/BlogCard.astro';
+import { getBlogs } from '../../lib/strapi';
+import EmptyState from '../cms/EmptyState.astro';
+
+const blogs = await getBlogs({ limit: 3 });
+---
+
+<section class="blog-section">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="blog-content-block">
+      <div class="section-header-block flex-verticle-center">
+        <div class="section-tag-block bottom-28px">
+          <div class="tag-circle"></div>
+          <div class="section-tag-text">Our blog</div>
+        </div>
+        <div class="header-block width-655px">
+          <h2 class="section-header"><span class="span-text is-one">Insights that drive </span><span class="main-span">smarter decisions</span></h2>
+        </div>
+      </div>
+      <div class="blog-cards-content">
+        <div class="blog-cms-list-wrap w-dyn-list">
+          {blogs.length > 0 ? (
+            <div role="list" class="blog-cms-list w-dyn-items">
+              {blogs.map((item) => (
+                <BlogCard blog={item} itemClass="blog-cms-list-item" variant="link" wId="35dd1134-112b-c624-932d-dae956d8ca2b" />
+              ))}
+            </div>
+          ) : (
+            <EmptyState />
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

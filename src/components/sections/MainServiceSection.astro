@@ -1,0 +1,34 @@
+---
+import ServiceCard from '../cards/ServiceCard.astro';
+import { getServices } from '../../lib/strapi';
+import EmptyState from '../cms/EmptyState.astro';
+
+const services = await getServices({ limit: 4 });
+---
+
+<section class="main-service-section">
+  <div class="w-layout-blockcontainer main-container width-extra-small w-container">
+    <div class="service-content-block-copy">
+      <div class="section-header-block flex-verticle-center">
+        <div class="section-tag-block bottom-28px">
+          <div class="tag-circle"></div>
+          <div>What We Do</div>
+        </div>
+        <div class="header-block width-625px">
+          <h2 class="section-header"><span class="span-text is-one">Our all</span> <span class="main-span _1">services</span></h2>
+        </div>
+      </div>
+      <div class="service-cms-list-block w-dyn-list">
+        {services.length > 0 ? (
+          <div role="list" class="service-cms-list w-dyn-items">
+            {services.map((item) => (
+              <ServiceCard service={item} itemClass="service-cms-list-item" iconAlt="Service Icon" />
+            ))}
+          </div>
+        ) : (
+          <EmptyState />
+        )}
+      </div>
+    </div>
+  </div>
+</section>

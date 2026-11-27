@@ -1,0 +1,35 @@
+{
+  "site": {
+    "name": "Konsal",
+    "title": "Konsal - Webflow HTML website template",
+    "description": "Konsal is a modern Webflow HTML website template designed for consulting firms, financial advisors, and professional services. Fully responsive, SEO-friendly, and easy to customize for a polished online presence.",
+    "url": "https://konsal-astro-theme.vercel.app",
+    "lang": "en",
+    "og_image": "/images/open-graph-image-1200x630-3.webp",
+    "favicon": "/images/favicon.svg",
+    "apple_touch_icon": "/images/webclip.svg",
+    "logo": "/images/Brand.svg",
+    "logo_alt": "Brand",
+    "footer_logo": "/images/Brand-Black.svg",
+    "footer_logo_alt": "Brand Black",
+    "footer_wordmark": "/images/KONSAl.svg",
+    "footer_wordmark_alt": "KONSAl logo"
+  },
+  "fonts": {
+    "google_families": ["Geist:300,400,500,600,700", "Instrument Serif:300,400,500,600,700"]
+  },
+  "webflow": {
+    "site_id": "688ac5029829b6b8a54f7982"
+  },
+  "social": {
+    "label": "Social media",
+    "x": "https://x.com",
+    "facebook": "https://facebook.com",
+    "instagram": "https://www.instagram.com/",
+    "linkedin": "https://www.linkedin.com/"
+  },
+  "credits": [
+    { "prefix": "Design by", "label": "Glimix Studio", "url": "https://glimix.studio" },
+    { "prefix": "Powered by", "label": "Webflow", "url": "https://webflow.com" }
+  ]
+}

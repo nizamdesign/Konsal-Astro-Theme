@@ -1,0 +1,37 @@
+---
+import type { Service } from '../../lib/strapi';
+import StrapiImage from '../cms/StrapiImage.astro';
+
+interface Props {
+  service: Service;
+  /** Class on the list item wrapper (differs per section in the template). */
+  itemClass: string;
+  /** Adds the template's `large` card variant (Home V2). */
+  large?: boolean;
+  iconAlt?: string;
+  /** Home V1 tags the arrow with `service-arrow`; the other lists don't. */
+  arrowClass?: string;
+}
+
+const { service, itemClass, large = false, iconAlt = '', arrowClass } = Astro.props;
+---
+
+<div role="listitem" class={`${itemClass} w-dyn-item`}>
+  <a href={`/services/${service.slug}`} class:list={['service-card-block', { large }, 'w-inline-block']}>
+    <div class="service-card-content">
+      <div class="service-card-icon-block"><StrapiImage media={service.icon} alt={iconAlt} class="service-card-icon" />
+        <div class="service-icon-bg"></div>
+      </div>
+      <div class="service-text-content">
+        <div class="text-medium">{service.title}</div>
+        <div class="body-text-default">{service.summary}</div>
+      </div>
+      <div class="link-block">
+        <div class="div-relative">
+          <div class="link-text">Learn more</div>
+          <div class="link-liner"></div>
+        </div><img src="/images/arrow-right-02.svg" loading="lazy" alt="arrow-right" class={arrowClass} />
+      </div>
+    </div>
+  </a>
+</div>

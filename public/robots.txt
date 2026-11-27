@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://konsal-astro-theme.vercel.app/sitemap-index.xml

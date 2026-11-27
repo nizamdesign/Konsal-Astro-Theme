@@ -1,0 +1,40 @@
+---
+import ServiceCard from '../cards/ServiceCard.astro';
+import { getServices } from '../../lib/strapi';
+import EmptyState from '../cms/EmptyState.astro';
+
+const services = await getServices({ limit: 4 });
+---
+
+<section class="service-section">
+  <div class="w-layout-blockcontainer main-container width-extra-small w-container">
+    <div class="service-content-block">
+      <div class="section-header-block flex-verticle-center">
+        <div class="section-tag-block bottom-28px">
+          <div class="tag-circle"></div>
+          <div>What We Do</div>
+        </div>
+        <div class="header-block width-625px">
+          <h2 data-w-id="c09dfbaa-fe7a-be5f-3d6d-1df5bec9263b" class="section-header"><span class="span-text is-one">Tailored solutions, </span><span class="main-span _1">measurable impact</span></h2>
+        </div>
+      </div>
+      <div class="service-cms-list-block w-dyn-list">
+        {services.length > 0 ? (
+          <div role="list" class="service-cms-list w-dyn-items">
+            {services.map((item) => (
+              <ServiceCard service={item} itemClass="service-cms-list-item" arrowClass="service-arrow" />
+            ))}
+          </div>
+        ) : (
+          <EmptyState />
+        )}
+      </div>
+      <div data-w-id="9bb6a808-127a-6999-dfd2-5843a6caba41" style="-webkit-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="button-block top-80px flex-verticle-center">
+        <a href="/service" class="primary-button outlined---black w-inline-block">
+          <div class="button-text">View all service</div>
+          <div class="button-bg black"></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

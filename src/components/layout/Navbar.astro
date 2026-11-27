@@ -1,0 +1,88 @@
+---
+import config from '../../config/config.json';
+import menu from '../../config/menu.json';
+import { currentAttrs } from '../../lib/links';
+
+const { site } = config;
+const { header } = menu;
+const path = Astro.url.pathname;
+---
+
+<div data-w-id="d878192b-dbd5-a6f4-cd3f-b872d789528c" data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar w-nav">
+  <div class="main-container w-container">
+    <div class="navbar-content-block">
+      <a {...currentAttrs('/', path, 'navbar-brand-block w-nav-brand')}><img src={site.logo} loading="lazy" alt={site.logo_alt} class="navbar-brand-text-image" /></a>
+      <div data-w-id="a79a732d-f6b3-11b0-1305-278b739a6806" class="navbar-buttons-block">
+        <a href={header.nav_button.url} class="primary-button is-nav w-inline-block">
+          <div class="button-text">{header.nav_button.label}</div>
+          <div class="button-bg white"></div>
+        </a>
+        <div class="menu-button w-nav-button">
+          <div class="menu-block">
+            <div class="menu-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 39 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 1.53516H30.5185" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+                <path d="M2 14.5H37" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+                <path d="M2 27.4609H30.5185" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+              </svg></div>
+          </div>
+        </div>
+      </div>
+      <nav role="navigation" class="navbar-menu w-nav-menu">
+        <div class="navbar-menu-content">
+          <div class="navbar-menu-item is-one">
+            {
+              header.primary.map((link) => (
+                <a {...currentAttrs(link.url, path, 'navbar-link-block w-inline-block')}>
+                  <div class="navbar-link-text">{link.label}</div>
+                  <div class="nav-link-liner" />
+                </a>
+              ))
+            }
+          </div>
+          <div class="navbar-menu-item is-two">
+            <div data-hover="false" data-delay="500" data-w-id="b624bad5-6dd0-84b7-590d-54d95ea3f5c5" class="nav-dropdown w-dropdown">
+              <div class="nav-dropdown-toggle w-dropdown-toggle">
+                <div class="navbar-link-text">{header.dropdown.label}</div>
+                <div aria-label="dropdown-icon" class="dropdown-icon w-embed"><svg width="14" height="8" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0.941406 1.00008L6.23431 6.29297C6.56761 6.62631 6.73431 6.79297 6.94141 6.79297C7.14851 6.79297 7.31521 6.62631 7.64851 6.29297L12.9414 1.00008" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg></div>
+              </div>
+              <nav class="nav-dropdown-list w-dropdown-list">
+                <div class="nav-dropdown-wrap">
+                  <div class="nav-dropdown-block">
+                    <div class="nav-dropdown-content">
+                      {
+                        header.dropdown.groups.map((group) => (
+                          <div class="nav-dropdown-item">
+                            <div class="text-x-small">{group.title}<br /></div>
+                            <div class="nav-dropdown-links">
+                              {group.links.map((link) => (
+                                <a {...currentAttrs(link.url, path, 'nav-dropdown-link')}>{link.label}</a>
+                              ))}
+                            </div>
+                          </div>
+                        ))
+                      }
+                    </div>
+                  </div>
+                </div>
+              </nav>
+            </div>
+            {
+              header.secondary.map((link) => (
+                <a {...currentAttrs(link.url, path, 'navbar-link-block w-inline-block')}>
+                  <div class="navbar-link-text">{link.label}</div>
+                  <div class="nav-link-liner" />
+                </a>
+              ))
+            }
+            <a {...currentAttrs(header.menu_button.url, path, 'primary-button is-menu w-inline-block')}>
+              <div class="button-text">{header.menu_button.label}</div>
+              <div class="button-bg white"></div>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+</div>

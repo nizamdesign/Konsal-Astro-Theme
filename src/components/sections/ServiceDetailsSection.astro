@@ -1,0 +1,26 @@
+---
+import BlocksRenderer from '../cms/BlocksRenderer.astro';
+import StrapiImage from '../cms/StrapiImage.astro';
+import type { Service } from '../../lib/strapi';
+
+interface Props {
+  service: Service;
+}
+
+const { service } = Astro.props;
+---
+
+<section class="service-details-section">
+  <div class="navbar-spacer"></div>
+  <div class="w-layout-blockcontainer main-container min-width w-container">
+    <div class="service-details-content-block">
+      <div data-w-id="861377ea-2a12-2298-0dff-be788b826dc8" style="-webkit-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 35%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="header-block width-985px">
+        <h2 class="display-header">{service.title}</h2>
+      </div>
+      <div data-w-id="861377ea-2a12-2298-0dff-be788b826dcc" style="-webkit-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="service-details-image-block"><StrapiImage media={service.image} class="service-details-image" loading="eager" /></div>
+      <div data-w-id="861377ea-2a12-2298-0dff-be788b826ddf" style="-webkit-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 8%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="service-rich-text-wrap">
+        <div class="service-rich-text-block w-richtext"><BlocksRenderer nodes={service.content} /></div>
+      </div>
+    </div>
+  </div>
+</section>
